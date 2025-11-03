@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Theme app utama (Material3 untuk Views) -->
+    <style name="Theme.Mind" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Colors -->
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+        <item name="android:colorBackground">@color/md_background</item>
+        <item name="colorSurface">@color/md_surface</item>
+        <item name="colorOnSurface">@color/md_on_surface</item>
+        <item name="colorError">@color/md_error</item>
+
+        <!-- Typography default pakai Poppins -->
+        <item name="fontFamily">@font/poppins_regular</item>
+
+        <!-- Komponen material (Chip, Button, dsb) ikut theme -->
+        <item name="materialButtonStyle">@style/Widget.Mind.Button</item>
+        <item name="chipStyle">@style/Widget.Mind.Chip</item>
+    </style>
+
+    <!-- Contoh widget styles -->
+    <style name="Widget.Mind.Button" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+
+    <style name="Widget.Mind.Chip" parent="Widget.Material3.Chip.Assist">
+        <item name="android:textStyle">bold</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style>
+</resources>

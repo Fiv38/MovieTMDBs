@@ -1,0 +1,147 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler"
+        android:background="@color/md_white"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="12dp"
+        android:overScrollMode="never"/>
+
+    <!-- Full-screen shimmer overlay shown during first refresh -->
+    <com.facebook.shimmer.ShimmerFrameLayout
+        android:id="@+id/shimmerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:shimmer_auto_start="false"
+        app:shimmer_duration="1400">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never">
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Title Discover -->
+                <View
+                    android:layout_width="140dp"
+                    android:layout_height="18dp"
+                    android:background="@drawable/bg_placeholder_rounded"/>
+
+                <!-- Horizontal posters (discover preview) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:layout_marginTop="10dp">
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_placeholder_rounded"/>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_placeholder_rounded"/>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_placeholder_rounded"/>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_placeholder_rounded"/>
+                </LinearLayout>
+
+                <!-- Title Genres -->
+                <View
+                    android:layout_width="170dp"
+                    android:layout_height="18dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_placeholder_rounded"/>
+
+                <!-- Chip row (genre) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <View android:layout_width="74dp" android:layout_height="34dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_placeholder_rounded"/>
+                    <View android:layout_width="92dp" android:layout_height="34dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_placeholder_rounded"/>
+                    <View android:layout_width="86dp" android:layout_height="34dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_placeholder_rounded"/>
+                    <View android:layout_width="64dp" android:layout_height="34dp"
+                        android:background="@drawable/bg_placeholder_rounded"/>
+                </LinearLayout>
+
+                <!-- Grid skeleton (2 baris x 3 kolom) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical">
+
+                    <!-- row 1 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <View
+                            android:layout_width="0dp" android:layout_height="200dp"
+                            android:layout_weight="1" android:layout_margin="6dp"
+                            android:background="@drawable/bg_placeholder_rounded"/>
+                        <View
+                            android:layout_width="0dp" android:layout_height="200dp"
+                            android:layout_weight="1" android:layout_margin="6dp"
+                            android:background="@drawable/bg_placeholder_rounded"/>
+                        <View
+                            android:layout_width="0dp" android:layout_height="200dp"
+                            android:layout_weight="1" android:layout_margin="6dp"
+                            android:background="@drawable/bg_placeholder_rounded"/>
+                    </LinearLayout>
+
+                    <!-- row 2 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <View
+                            android:layout_width="0dp" android:layout_height="200dp"
+                            android:layout_weight="1" android:layout_margin="6dp"
+                            android:background="@drawable/bg_placeholder_rounded"/>
+                        <View
+                            android:layout_width="0dp" android:layout_height="200dp"
+                            android:layout_weight="1" android:layout_margin="6dp"
+                            android:background="@drawable/bg_placeholder_rounded"/>
+                        <View
+                            android:layout_width="0dp" android:layout_height="200dp"
+                            android:layout_weight="1" android:layout_margin="6dp"
+                            android:background="@drawable/bg_placeholder_rounded"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</FrameLayout>
